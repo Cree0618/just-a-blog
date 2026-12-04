@@ -11,7 +11,7 @@ Pokud sis nevšiml skoku ve schopnostech, tak asi neděláš na ničem těžkým
 My ostatní jsme se od tý doby posunuli k fakt těžkým problémům. Přešli jsme od mobilních a webovejch appek k optimalizaci kódu pro hardware, trénování modelů a k tomu, aby běžely rychle na všech možnejch čipech. Víš, k řešení skutečnejch problémů.
 
 Fakt si myslím, že většina lidí ani nedokáže nejnovější modely a možnosti, který otevřely, nějak využít. Vím, že Opus, Fable nebo Astra jsou chytřejší než já v podstatě ve všem. Mám dost pokory, abych to přiznal. Teď jsou většinou nečinný a čekaj, až je zavolám. Tohle se brzo změní, stejně jako jsme přešli od chatbotů k agentům. 
-Je to, jak to je. Jestli nesouhlasíš, tak se tě chci zeptat: V čem jsi lepší? Protože to teda rozhodně není psaní kódu, matika a hledání chytrejch řešení.
+Je to, jak to je. Jestli nesouhlasíš, tak se tě chci zeptat: V čem jsi lepší? Protože to teda rozhodně není psaní kódu, matice a hledání chytrejch řešení.
 
 Jsem tu vlastně jen od toho, abych modelu dal kontext a tlačil na něj, aby byl ambicióznější. Někdy nevěnuje attention správnejm tokenům a já ho šťouchnu. Zapoj ten kabel, jo? 
 Příštích pár let bude hodně drsnejch pro lidi, který se nedokážou smířit s pocitem, že LLM je lepší než oni v podstatě v jakýkoli ekonomický činnosti. 
